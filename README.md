@@ -17,7 +17,7 @@
 
 ### Sobre mim
 
-Engenheiro de Software com **+7 anos de experiência** construindo sistemas escaláveis, modernos e de alto desempenho. Foco em qualidade contínua, código limpo e automação — com experiência em fintechs, e-commerce e grandes instituições financeiras. Também atuo como professor universitário e mentor.
+Engenheiro de Software com **+8 anos de experiência** construindo sistemas escaláveis, modernos e de alto desempenho. Foco em qualidade contínua, código limpo e automação — com experiência em fintechs, e-commerce e grandes instituições financeiras. Também atuo como professor universitário e mentor.
 
 ---
 
